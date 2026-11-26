@@ -1,0 +1,30 @@
+=== ALF-EWG SENSOR GRID SIMULATION ===
+Station 101 | Region: Upper Valley | Coordinates: (30.3185, 78.0312) | Hazard: 70.8
+Station 102 | Region: River Bend | Coordinates: (30.3, 78.0) | Hazard: 36.8
+[AUDIT] station=101, raw soil saturation=78.0, raw vibration=12.0, river level=3.4m
+Original buffer size=2, copied buffer size=3
+Regional cluster station count: 2
+Station 101 has the higher hazard index.
+
+--- CYCLICAL SENSOR SWEEP (runtime dispatch) ---
+Node 201 | rainfall=42.0 mm/h | threshold=EXCEEDED
+Node 202 | rainfall=18.0 mm/h | threshold=normal
+
+========== REGIONAL ALERT DISPATCH ==========
+STATION     REGION            RISK        STATUS
+---------------------------------------------
+[SIREN 1] Upper Valley: ALERT DISPATCHED
+101         Upper Valley      70.8        ALERT
+[SIREN 2] River Bend: monitoring
+102         River Bend        36.8        MONITOR
+
+--- EVACUATION ROUTE PRIORITY ---
+River Bend:
+  Hill Shelter | 15.0 min | capacity 250
+Upper Valley:
+  Community Hall | 12.0 min | capacity 180
+  School Ground | 8.0 min | capacity 90
+
+Persisted incident records: 2
+Active sensor stations: 4
+Global alert level: 2
